@@ -1,22 +1,13 @@
 [[FreeSurfer Overview]]
 
-As you did for skullstripping, SSH into the computer you'll be working from (again you'll probably want ba8) by entering into the terminal:
 
-```bash
-$ ssh -X <username>@ba8.mit.edu
-```
+##Control Point Edits
 
-Open up FreeView:
-
-```bash
-$ freeview &
-```
 
 Now go to FreeView and you can start making control point edits:
 
 
 On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Tabs](http://www.mit.edu/~nayeonk/freesurfertabs1.png)
-
 
 **Loading the Necessary Files**
 
@@ -34,20 +25,15 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 ![Control Points icon](http://www.mit.edu/~nayeonk/control1.png)
     - If you have previously made a point set for this brain before, click on ![control_load](http://www.mit.edu/~nayeonk/control_load.png) to load `control.dat` from the `tmp` folder (this should be in the subject folder). Again make sure you select "control points" instead of "way points".
 
-*Note.* Loading the above files can be done entirely from the terminal if you're interested:
-
-```bash
-$ cd /path/to/subjects/directory/subjectfoldername
-$ freeview -v mri/orig.mgz -v mri/wm.mgz -f surf/lh.white -f surf/rh.white -c tmp/control.dat &
-```
-
 **Adding Control Points**
 
 Click on ![freesurfer_cpedit](http://www.mit.edu/~nayeonk/Edit.png) to change your cursor to a point set editor. Now you can add control points to the `wm` volume. Control points are used to include white matter that is not inside the surface - if there's a large area, just put a lot of control points there. Don't try to use control points to get rid of gray matter inside the surface boundary, that's what white matter editing is for.
 
 **Applying Control Point Edits**
 
-When you're done, put the brain on the queue on ba3 (see [[Reconstruction Process]]).
+In the python software, click **"Recon Control Points"** . This will take ~10 hours, leave it on the queue overnight.
+*Always set control points before adjusting White Matter Edits.*
+(see [[Reconstruction Process]]).
  
 **Helpful Shortcuts**
 
