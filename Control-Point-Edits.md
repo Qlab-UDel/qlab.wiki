@@ -1,7 +1,7 @@
 [[FreeSurfer Overview]]
 
 
-##Control Point Edits
+## Control Point Edits
 
 
 Now go to FreeView and you can start making control point edits:
@@ -12,7 +12,7 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 **Loading the Necessary Files**
 
 1. Volumes
-    - Click on ![freesurfer_load](http://www.mit.edu/~nayeonk/freesurfer_load.png) under the "Volumes" tab and go to the folder that contains the MRI volumes (usually called `mri`). Load `orig.mgz` and `wm.mgz` onto FreeView.
+    - Click on **"Load Volume"** under the "Volumes" tab and go to the folder that contains the MRI volumes (usually called `mri`). Load `orig.mgz` and `wm.mgz` onto FreeView.
     - For `wm.mgz` change the Color map from "Grayscale" to "Heat". *Make sure that the `wm` volume is above the `orig` volume.*
     - Play with the opacity of the `wm` volume until you see white/gray matter contrast. 
 
@@ -21,13 +21,13 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 
 3. Point Sets  
 *This is essential to adding control points.*
-    - If this is your first time adding control points to this brain, click on ![freesurfer_new](http://www.mit.edu/~nayeonk/freesurfer2.png) to create a new control point set. Name the new point set `control.dat`, make sure you select "control points" instead of "way points", assign template volume to `wm`, then click "OK".   
+    - If this is your first time adding control points to this brain, click on **"New Point Set"** to create a new control point set. Name the new point set `control.dat`, make sure you select "control points" instead of "way points", assign template volume to `wm`, then click "OK".   
 ![Control Points icon](http://www.mit.edu/~nayeonk/control1.png)
-    - If you have previously made a point set for this brain before, click on ![control_load](http://www.mit.edu/~nayeonk/control_load.png) to load `control.dat` from the `tmp` folder (this should be in the subject folder). Again make sure you select "control points" instead of "way points".
+    - If you have previously made a point set for this brain before, click on **"LoadPoint Set"** to load `control.dat` from the `tmp` folder (this should be in the subject folder). Again make sure you select "control points" instead of "way points".
 
 **Adding Control Points**
 
-Click on ![freesurfer_cpedit](http://www.mit.edu/~nayeonk/Edit.png) to change your cursor to a point set editor. Now you can add control points to the `wm` volume. Control points are used to include white matter that is not inside the surface - if there's a large area, just put a lot of control points there. Don't try to use control points to get rid of gray matter inside the surface boundary, that's what white matter editing is for.
+Click on **"Point Set Edit"** to change your cursor to a point set editor. Now you can add control points to the `wm` volume. Control points are used to include white matter that is not inside the surface - if there's a large area, just put a lot of control points there. Don't try to use control points to get rid of gray matter inside the surface boundary, that's what white matter editing is for.
 
 **Applying Control Point Edits**
 
