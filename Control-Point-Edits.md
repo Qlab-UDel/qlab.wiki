@@ -5,9 +5,7 @@
 
 
 Now go to FreeView and you can start making control point edits:
-
-
-On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Tabs](http://www.mit.edu/~nayeonk/freesurfertabs1.png)
+On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets).
 
 **Loading the Necessary Files**
 
@@ -22,7 +20,7 @@ On the left, you will see 3 tabs (Volumes, Surfaces, Point Sets) like this: ![Ta
 3. Point Sets  
 *This is essential to adding control points.*
     - If this is your first time adding control points to this brain, click on **"New Point Set"** to create a new control point set. Name the new point set `control.dat`, make sure you select "control points" instead of "way points", assign template volume to `wm`, then click "OK".   
-![Control Points icon](http://www.mit.edu/~nayeonk/control1.png)
+
     - If you have previously made a point set for this brain before, click on **"LoadPoint Set"** to load `control.dat` from the `tmp` folder (this should be in the subject folder). Again make sure you select "control points" instead of "way points".
 
 **Adding Control Points**
@@ -33,7 +31,6 @@ Click on **"Point Set Edit"** to change your cursor to a point set editor. Now y
 
 In the python software, click **"Recon Control Points"** . This will take ~10 hours, leave it on the queue overnight.
 *Always set control points before adjusting White Matter Edits.*
-(see [[Reconstruction Process]]).
  
 **Helpful Shortcuts**
 
@@ -46,7 +43,5 @@ You may find it helpful to toggle (check/uncheck volumes and surfaces) in order 
 - **Ctrl+F** allows surface toggling
 - **Ctrl+C** allows toggling between the two surfaces (make sure you are under surfaces tab to use this one)
 - See [the official FreeView wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeviewGuide/FreeviewReference/FreeviewMouseCommands) for more shortcuts
-
-**Next step:** [[Reconstruction Process]]
 
 [[FreeSurfer Overview]]
