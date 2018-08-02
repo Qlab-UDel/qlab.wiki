@@ -1,5 +1,3 @@
-This is a list of topics pertaining to FreeSurfer brain analysis.
-
 ### If working from a computer that is not the Qi Group Computer:
 1.	Open Terminal on your Mac
 2.	ssh qigroup@mindhive.ling.udel.edu
