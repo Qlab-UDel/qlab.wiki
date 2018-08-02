@@ -44,4 +44,5 @@ You may find it helpful to toggle (check/uncheck volumes and surfaces) in order 
 - **Ctrl+C** allows toggling between the two surfaces (make sure you are under surfaces tab to use this one)
 - See [the official FreeView wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeviewGuide/FreeviewReference/FreeviewMouseCommands) for more shortcuts
 
+**Next Step:** [[White Matter Edits]]
 [[FreeSurfer Overview]]
