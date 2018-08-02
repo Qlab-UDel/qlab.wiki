@@ -6,7 +6,19 @@ Skullstrip > Reconstruction > Control Point Edits > Reconstruction > White Matte
 * [[Skullstripping]]
 * [[Control Point Edits]]
 * [[White Matter Edits]]
-* [[Reconstruction Process]]
 * [Troubleshooting](FreeSurfer-Troubleshooting) (if necessary)
+
+### If working from a computer that is not the Qi Group Computer:
+1.	Open Terminal on your Mac
+2.	ssh qigroup@mindhive.ling.udel.edu
+3.	“Are you sure you want to continue connecting (yes/no)?”
+4.	Enter password.
+### Both computers:
+5.	Run command:
+```bash
+python /Users/qigroup/Documents/project/blast/scripts/edit_freesurfer_surface.py
+```
+6.	When the software loads, ensure Project Surface Directory reads /Users/qigroup/Documents/project/blast/surfaces
+7.	Enter the subject id in “Subject id”
 
 For more reference material, or if something is not listed here, see [the official FreeSurfer wiki](http://ftp.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki).
