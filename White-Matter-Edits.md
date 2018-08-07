@@ -10,7 +10,7 @@ After editing control points to include white matter that was outside of the sur
 
 3. **Erase gray matter.** There will be areas in the brain where FreeSurfer thought that gray matter was white and drew the surface around it. In this case, the red/yellow `wm` volume will cover those gray matter areas, and we need to erase the `wm` volume there for FreeSurfer to get it right the next time around. On the left of the screen under the "Volumes" tab, make sure `wm` is selected and set "Brush value" to 0 - this will enable you to erase areas of the volume. Now look through the brain and find the areas that are actually gray matter inside the surface boundary and erase them.
 
-4. **Recon the brain.** When you're done and satisfied, go to the python software and press **"Recon WM Edits"**. (see [[Reconstruction Process]]).
+4. **Recon the brain.** When you're done and satisfied, go to the python software and press **"Recon WM Edits"**.
 
 For more about white matter edits, see [the official FreeSurfer wiki](http://ftp.nmr.mgh.harvard.edu/fswiki/FsTutorial/WhiteMatterEdits).
 
