@@ -13,9 +13,9 @@ It's super simple and fast!
 2. Skullstripping is based on the watershed parameter, which helps FreeSurfer make the brainmask. The default value is 25. If the red area of the brainmask volume includes some of the skull, lower the watershed parameter. If the brainmask is too small and doesn't include some of the brain matter, you'll want to increase the watershed parameter. 
 
 3. Exit FreeView and the GUI. In the terminal, run the command:
-'''bash
+```bash
 recon-all -skullstrip  -clean-bm -gcut -subjid [subject id]
-'''
+```
 This command usually takes less than 2 minutes to run. Then you can reopen the brain volumes in FreeView by clicking “View gcuts effect” and repeat the process until the brainmask is as good as possible. A good technique is to start by steadily lowering the watershed parameter by ~2 until it starts cutting into the brain, and then bump it back up so it includes the entire brain.
 
 **Next step:** [[Control Point Edits]]
