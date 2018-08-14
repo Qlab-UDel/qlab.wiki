@@ -1,6 +1,6 @@
 [[FreeSurfer Overview]]
 
-##White Matter Edits
+## White Matter Edits
 After editing control points to include white matter that was outside of the surface, you may need to edit the white matter volume itself to get rid of gray matter that is inside the surface boundary.
 
 1. **Backup.** As usual, the first thing to do is backup the original white matter volume file. To do this, go to your subject's `mri` folder and copy `wm.mgz` to `wm_orig.mgz`.
