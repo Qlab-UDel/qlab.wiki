@@ -9,8 +9,8 @@ workgroup --cd --group cbbi
 
 ## Edit your .bashrc file
 `vi ~/.bashrc`
-press the key i to enter the insert mode
-copy and paste the following into your .bashrc file.
+* press the key i to enter the insert mode
+* copy and paste the following into your .bashrc file.
 
 ```
 # User specific aliases and functions
@@ -36,6 +36,6 @@ fi
 alias ls="ls --color=auto"
 ```
 
-Press ESC, type `:wq` to save the .bashrc.
-Source the updated .bashrc file
+* Press ESC, type `:wq` to save the .bashrc.
+* Source the updated .bashrc file
 `source ~/.bashrc`
