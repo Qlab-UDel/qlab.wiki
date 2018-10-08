@@ -1,0 +1,41 @@
+## Log into Caviness
+```
+ssh yourudid@caviness.hpc.udel.edu
+enter your ud password
+workgroup --cd --group cbbi
+```
+## Check your storage quota
+`my_quotas`
+
+## Edit your .bashrc file
+`vi ~/.bashrc`
+press the key i to enter the insert mode
+copy and paste the following into your .bashrc file.
+
+```
+# User specific aliases and functions
+PATH=/opt/shared/anaconda/5.2.0-python2/bin:$PATH
+PATH=/opt/shared/slurm/17.11.8/bin:$PATH
+PATH=/opt/shared/singularity/2.5.1/bin:$PATH
+PATH=/opt/shared/matlab/r2018a/bin:$PATH
+PATH=/opt/shared/r/3.5.1/bin:$PATH
+PATH=/opt/shared/gcc/8.1.0/bin:$PATH
+PATH=/opt/shared/cmake/3.11.3/bin:$PATH
+PATH=/opt/shared/openmpi/3.1.1-intel/bin:$PATH
+PATH=/work/cbbi/sw/fsl/5.0.11/bin:$PATH
+
+# Setup a fancy shell command prompt:
+prompt1="\[\e[0;33m\][\A]\[\e[0m\]" # Display the time in the bash prompt
+prompt2="\[\e[1;39m\]\u@\h:\W\$\[\e[0m\] " # Add username@host:dir$
+PROMPT_COMMAND='PS1="\[\e[1;37m\e[44m\]${project_name}\[\e[0;0m\]${prompt1}${prompt2}"'
+if [ -f /etc/bash_completion ]; then
+    . /etc/bash_completion
+fi
+
+# Aliases
+alias ls="ls --color=auto"
+```
+
+Press ESC, type `:wq` to save the .bashrc.
+Source the updated .bashrc file
+`source ~/.bashrc`
