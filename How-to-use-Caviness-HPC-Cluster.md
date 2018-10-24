@@ -12,7 +12,7 @@ workgroup --cd --group cbbi
 ## Edit your .bashrc file
 `vi ~/.bashrc`
 * press the key i to enter the insert mode
-* copy and paste the following into your .bashrc file.
+* copy and paste the following into your .bashrc file (removing pre-existing information)
 
 ```
 # User specific aliases and functions
