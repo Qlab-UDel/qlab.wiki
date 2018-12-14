@@ -1,0 +1,1 @@
+![](https://sites.udel.edu/q-lab/files/2018/02/blue_no_bg-2hbait8.png)
