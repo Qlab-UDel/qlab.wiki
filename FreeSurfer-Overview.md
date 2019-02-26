@@ -6,7 +6,7 @@
 ### Both computers:
 5.	Run command:
 ```bash
-python /Users/qigroup/Documents/project/blast/scripts/edit_freesurfer_surface.py
+python /Users/qigroup/Documents/projects/blast/scripts/edit_freesurfer_surface.py
 ```
 6.	When the software loads, ensure Project Surface Directory reads **/Users/qigroup/Documents/project/blast/surfaces**
 7.	Enter the subject ID.
