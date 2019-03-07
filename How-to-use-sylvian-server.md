@@ -3,7 +3,7 @@
 
 # Start a new remote desktop session in order to use the software installed on sylvian
 * Download [x2go client software](https://wiki.x2go.org/doku.php/download:start)
-* Start a new session or log into your existing session
+* Start a new session or log into your existing session (if you are not connected to the network, you must VPN in)
 * Session Name: sylvian
 * Host: sylvian.ling.udel.edu
 * Login: your username
