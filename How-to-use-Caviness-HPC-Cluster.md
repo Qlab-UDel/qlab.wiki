@@ -46,5 +46,7 @@ alias ls="ls --color=auto"
 SLURM (with some PBS compatibility functions) is the queueing system that is being used. SLURM has many capabilities that are extremely helpful in an HPC context. Teaching SLURM is beyond the scope of this intro document. Please familiarize yourself with the numerous tutorials on the web. Here is an example:
 
 SLURM primer: http://www.nccs.nasa.gov/primer/slurm/slurm.html#quickstart
+
 SLURM summary: http://slurm.schedmd.com/pdfs/summary.pdf
+
 SLURM commands in relation to other batch managers: http://slurm.schedmd.com/rosetta.pdf
