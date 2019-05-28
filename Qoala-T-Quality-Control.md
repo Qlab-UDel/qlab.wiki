@@ -66,7 +66,7 @@ You should see the following files: aseg_stats.txt, aparc_thickness_lh.txt, apar
 
 Go to the online [Qoala-T app](https://qoala-t.shinyapps.io/qoala-t_app/) and insert the extracted text files in respective locations.
 
-![](https://github.com/jlegault/Images_for_uploads/blob/master/qoala_t_app_inserts.png)
+![](https://github.com/jlegault/Materials_for_Inspection_of_sMRI_data/blob/master/Images_for_wiki_page/qoala_t_app_inserts.png)
 
 Then look at the graphical output, save this image, and download the .csv file.
 
