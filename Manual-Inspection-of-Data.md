@@ -1,6 +1,6 @@
 # Inspecting MRI data before running Freesurfer edits
 
-You should always inspect the MRI data to decide whether you should edit your brain structure scan data and choose which edits to run.  The purpose of this page is to guide you through the process of decision making and documentation before and while you do the actual Freesurfer edits such as skullstripping, gray matter and white matter edits, and control point editing. You can also see our full step-by-step [tutorial for Freesurfer edits](https://github.com/jlegault/Materials_for_Inspection_of_sMRI_data/blob/master/freesurfer_edits_tutorial.pdf).
+You should always inspect the MRI data to decide whether you should edit your brain structure scan data and choose which edits to run.  The purpose of this page is to guide you through the process of decision making and documentation before and while you do the actual Freesurfer edits such as skullstripping, gray matter and white matter edits, and control point editing. You can also see our full step-by-step [tutorial for Freesurfer edits](https://github.com/jlegault/Materials_for_Inspection_of_sMRI_data/blob/master/Freesurfer_Edits_Full_Tutorial.pdf).
 
 ## Which data should undergo manual inspection? 
 
