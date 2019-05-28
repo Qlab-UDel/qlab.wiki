@@ -65,4 +65,11 @@ You should see the following files: aseg_stats.txt, aparc_thickness_lh.txt, apar
 ### Step 2:Input gray matter measures onto online Qoala-T app
 
 Go to the online [Qoala-T app](https://qoala-t.shinyapps.io/qoala-t_app/) and insert the extracted text files in respective locations.
+
+![](https://github.com/jlegault/Images_for_uploads/blob/master/qoala_t_app_inserts.png)
+
 Then look at the graphical output, save this image, and download the .csv file.
+
+**Next Step:** [[Manual Inspection of Data]]
+
+**Previous Step:** [[Freesurfer Overview]]
