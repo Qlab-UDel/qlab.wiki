@@ -10,3 +10,18 @@ Reproducibility and Open Science
       * ReadMe Document
     3. Clarity
       * Jupyter Notebook
+
+*** Reproducibility and Open Science
+
+This [[https://youtu.be/NDNYPDm1-2c][video]] explains reproducibility and why we use coding best practices.
+
+The difference between /reproducible/ and /replicable/ research is whether you find the same results with the same or different data. /Robust/ research means finding the same results with the same data but a different code that addresses the same research question. Our lab’s standard for code is to create replicable, reproducible, and robust research.
+|    |    |Data        |Data      |
+|    |    |same        |different |
+|Code|same|reproducible|replicable|
+|Code|different|robust|generalizable|
+
+
+ (source: Kirstie Whitaker, Cambridge University)
+
+We also share our work with other researchers and would like our work recognized, so in return, make sure to credit anyone who develops a script or tool that you use or adapt. There is [[https://www.onlinebrainintensive.com/][additional online training]] from Online Brain Intensive about reproducible neuroimaging research and version control.
