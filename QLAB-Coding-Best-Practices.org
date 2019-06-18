@@ -31,4 +31,16 @@ We also share our work with other researchers and would like our work recognized
 
 *** Overview
 
-What is “version control”, and why should you care? A Version Control System (VCS) allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Learn more about version control [[https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control][here.]]
+What is “version control”, and why should you care? 
+
+A Version Control System (VCS) allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Learn more about version control [[https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control][here.]]
+
+*** Git
+
+Although Git is a VCS, Git thinks about its data very differently compared to other VCS(s). Conceptually, most other systems store information as a list of file-based changes. Instead, Git thinks of its data more like a set of snapshots of a mini filesystem. Every time you commit, or save the state of your project in Git, it basically takes a picture of what all your files look like at that moment and stores a reference to that snapshot. Learn more about Git [[https://git-scm.com/book/en/v1/Getting-Started-Git-Basics][here.]]
+
+*** Github
+
+What is GitHub? 
+
+GitHub is a cloud-based, code hosting platform that allows developers to store and manage codes. It lets you and others work together on projects from anywhere. Watch this fun video on the concept of [[https://www.youtube.com/watch?v=w3jLJU7DT5E][Github.]]
