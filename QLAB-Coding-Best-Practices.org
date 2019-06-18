@@ -77,8 +77,9 @@ The steps to fork the QLAB repository are:
 
 Forking the repository allows us to access the files online through your GitHub account, but you don’t have these files on your computer. Setting up a local clone of the fork allows you to access the files of the repository in your files on your local computer.
 
-The instructions for setting up your local clone in your local terminal and working in a branch on your local clone are found in the ReadMe document of the [[https://github.com/Qlab-UDel/qlab][QLAB Repository]]. See the figure below for how to navigate the ReadMe document where these steps are outlined. Perform these steps in Git.
+The instructions for setting up your local clone in your local terminal and working in a branch on your local clone are found in the ReadMe document of the [[https://github.com/Qlab-UDel/qlab][QLAB Repository]].
 
 *** Workflow
+
 
 
