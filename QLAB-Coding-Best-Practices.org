@@ -7,10 +7,11 @@ Reproducibility and Open Science
       * Git
       * GitHub
       * Download
-    2. Documentation
+    2. Qlab Respository
+    3. Documentation
       * Comments
       * ReadMe Document
-    3. Clarity
+    4. Clarity
       * Jupyter Notebook
 
 * Reproducibility and Open Science
