@@ -95,11 +95,44 @@ For example, another lab member may rerun an analysis with a new dataset, or ada
 
 *** QLAB guidelines for writing comments
 
+**** /General/
 1. Approximately half of your script should be comments. 
 2. Be concise but clear when writing comments. 
 3. Use the imperative mood.
 
-Good example: “concatenate data” 
+*Good example:* “concatenate data” 
 
-Bad example: “This is a loop that concatenates the data”, “looping through data to concatenate it”, “here is where I loop through data to concatenate it”. 
+*Bad example:* “This is a loop that concatenates the data”, “looping through data to concatenate it”, “here is where I loop through data to concatenate it”. 
+
+
+**** /Other General Guidelines/
+1. When possible, use a single loop to run multiple steps instead of looping through the same data several times in a row.
+2. Avoid nested loops (loops within loops).
+
+
+**** /Variable names/
+
+Every time you initiate a variable, write a comment in the line above to explain the function of the variable.
+
+/Don’t create variable names starting with a number./
+
+/Variable names must be distinct and descriptive./
+
+*Good example:* file_length
+
+*Bad example:* n
+
+/Don’t use capital letters or spaces. Separate words with underscores instead./
+
+*Good example:* participant_age, file_length
+
+*Bad example:* particpantAge, File length, 2_data
+
+/When indexing through a loop, use a clear variable as the index./
+
+*Good example:* row_num, col_num, list_index
+
+*Bad example:* i, j, k, x
+
+
 
