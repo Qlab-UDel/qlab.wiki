@@ -6,6 +6,7 @@ Reproducibility and Open Science
       * Overview
       * Git
       * GitHub
+      * Download
     2. Documentation
       * Comments
       * ReadMe Document
@@ -48,4 +49,5 @@ GitHub is a cloud-based, code hosting platform that allows developers to store a
 
 Learn more the basics functions of version control, Git, and Github and how they all tie in together [[https://guides.github.com/introduction/git-handbook/][here.]]
 
-Let's download Git and Github
+*** Download
+Let's download [[http://git-scm.com/downloads][Git]] and create a [[https://github.com/join][Github]] account. 
