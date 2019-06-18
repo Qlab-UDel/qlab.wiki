@@ -4,6 +4,7 @@ QLAB Coding Best Practices
 Reproducibility and Open Science
     1. Version Control
       * Overview
+      * Git
       * GitHub
     2. Documentation
       * Comments
@@ -11,7 +12,7 @@ Reproducibility and Open Science
     3. Clarity
       * Jupyter Notebook
 
-*** Reproducibility and Open Science
+* Reproducibility and Open Science
 
 This [[https://youtu.be/NDNYPDm1-2c][video]] explains reproducibility and why we use coding best practices.
 
@@ -25,3 +26,9 @@ The difference between /reproducible/ and /replicable/ research is whether you f
  (source: Kirstie Whitaker, Cambridge University)
 
 We also share our work with other researchers and would like our work recognized, so in return, make sure to credit anyone who develops a script or tool that you use or adapt. There is [[https://www.onlinebrainintensive.com/][additional online training]] from Online Brain Intensive about reproducible neuroimaging research and version control.
+
+* Version Control
+
+*** Overview
+
+What is “version control”, and why should you care? A Version Control System (VCS) allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Learn more about version control [[https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control][here.]]
