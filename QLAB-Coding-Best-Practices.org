@@ -7,7 +7,11 @@ Reproducibility and Open Science
       * Git
       * GitHub
       * Download
-    2. Qlab Respository
+    2. Qlab Repository
+      * Fork
+      * Clone
+      * Branch
+      * Workflow
     3. Documentation
       * Comments
       * ReadMe Document
@@ -48,7 +52,8 @@ What is GitHub?
 
 GitHub is a cloud-based, code hosting platform that allows developers to store and manage codes. It lets you and others work together on projects from anywhere. Watch this fun video on the concept of [[https://www.youtube.com/watch?v=w3jLJU7DT5E][Github.]]
 
-Learn more the basics functions of version control, Git, and Github and how they all tie in together [[https://guides.github.com/introduction/git-handbook/][here.]]
+Learn more the basics commands of Git and Github and how they tie in together [[https://guides.github.com/introduction/git-handbook/][here.]]
 
 *** Download
-Let's download [[http://git-scm.com/downloads][Git]] and create a [[https://github.com/join][Github]] account. 
+Let's download [[http://git-scm.com/downloads][Git]] and create a [[https://github.com/join][Github]] account. Practice with a short Github tutorial [[https://guides.github.com/activities/hello-world/][here.]]
+
