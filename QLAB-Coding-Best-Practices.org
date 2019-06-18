@@ -64,3 +64,8 @@ Learn more the basics commands of Git and Github and how they tie in together [[
 You will be contributing to the Qlab repository and in order to access QLAB scripts, you will need to fork the QLAB public repository to your own personal GitHub account. 
 
 A fork is a copy of a repository, so forking a repository allows you to make changes to the repository, without affecting the original project. Learn more about forking a project [[https://guides.github.com/activities/forking/][here,]]
+
+*** Fork
+
+
+[[https://flic.kr/p/2ggfNEV]]
