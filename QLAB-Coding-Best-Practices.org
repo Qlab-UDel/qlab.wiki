@@ -67,5 +67,9 @@ A fork is a copy of a repository, so forking a repository allows you to make cha
 
 *** Fork
 
+The steps to fork the QLAB repository are: 
+1. Log into you personal Github account. 
+1. Navigate to the QLAB repository through this link.
+2. Press the fork button on the top right corner. See the figure below for more clarification.
 
-[[https://flic.kr/p/2ggfNEV]]
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48086680073/in/dateposted-public/" title="Fork"><img src="https://live.staticflickr.com/65535/48086680073_6b42bb6ed3_b.jpg" width="1024" height="466" alt="Fork"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
