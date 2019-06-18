@@ -1,0 +1,12 @@
+#+BEGIN_QUOTE
+QLAB Coding Best Practices
+#+END_QUOTE
+Reproducibility and Open Science
+    1. Version Control
+      * Overview
+      * GitHub
+    2. Documentation
+      * Comments
+      * ReadMe Document
+    3. Clarity
+      * Jupyter Notebook
