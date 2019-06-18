@@ -81,5 +81,5 @@ The instructions for setting up your local clone in your local terminal and work
 
 *** Workflow
 
-
+Understanding the workflow of Github 
 
