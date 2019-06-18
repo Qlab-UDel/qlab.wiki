@@ -81,5 +81,7 @@ The instructions for setting up your local clone in your local terminal and work
 
 *** Workflow
 
-Understanding the workflow of Github 
+Understanding the workflow of Github is crucial to your work in the Qlab. Learn more [[https://guides.github.com/introduction/flow/][here.]]
+
+You will be creating branches and contributing on your local clone. When you are satisfied with your work, you will push your work to your Github repository. Then, you will share your branch with your team. When your team is satisfied, you will submit a pull request. Once approved, your contributions will merge into the Qlab's master repository and will be available to everyone. 
 
