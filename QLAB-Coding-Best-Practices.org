@@ -85,3 +85,21 @@ Understanding the workflow of Github is crucial to your work in the Qlab. Learn 
 
 You will be creating branches and contributing on your local clone. At the end of each working day, you will push your work to your Github repository. Once you have a working copy of your code that is usable by everyone, you will submit a pull request. Once approved, your contributions will merge into the Qlab's master repository and will be available to everyone. 
 
+* Documentation
+
+** Comments
+
+Writing comments in your script is extremely important to someone reading your code to understand the steps involved. 
+
+For example, another lab member may rerun an analysis with a new dataset, or adapt it for another lab project
+
+*** QLAB guidelines for writing comments
+
+1. Approximately half of your script should be comments. 
+2. Be concise but clear when writing comments. 
+3. Use the imperative mood.
+
+Good example: “concatenate data” 
+
+Bad example: “This is a loop that concatenates the data”, “looping through data to concatenate it”, “here is where I loop through data to concatenate it”. 
+
