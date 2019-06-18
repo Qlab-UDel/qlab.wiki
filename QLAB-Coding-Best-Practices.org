@@ -9,8 +9,7 @@ Reproducibility and Open Science
       * Download
     2. Qlab Repository
       * Fork
-      * Clone
-      * Branch
+      * Cloning and working on your local branch
       * Workflow
     3. Documentation
       * Comments
@@ -75,4 +74,11 @@ The steps to fork the QLAB repository are:
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48086680073/in/dateposted-public/" title="Fork"><img src="https://live.staticflickr.com/65535/48086680073_6b42bb6ed3_b.jpg" width="1024" height="466" alt="Fork"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
 *** Clone
+
+Forking the repository allows us to access the files online through your GitHub account, but you don’t have these files on your computer. Setting up a local clone of the fork allows you to access the files of the repository in your files on your local computer.
+
+The instructions for setting up your local clone in your local terminal and working in a branch on your local clone are found in the ReadMe document of the [[https://github.com/Qlab-UDel/qlab][QLAB Repository]]. See the figure below for how to navigate the ReadMe document where these steps are outlined. Perform these steps in Git.
+
+*** Workflow
+
 
