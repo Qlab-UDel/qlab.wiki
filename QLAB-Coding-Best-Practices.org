@@ -16,7 +16,8 @@ Reproducibility and Open Science
 
 This [[https://youtu.be/NDNYPDm1-2c][video]] explains reproducibility and why we use coding best practices.
 
-The difference between /reproducible/ and /replicable/ research is whether you find the same results with the same or different data. /Robust/ research means finding the same results with the same data but a different code that addresses the same research question. Our lab’s standard for code is to create replicable, reproducible, and robust research.
+The difference between /reproducible/ and /replicable/ research is whether you find the same results with the same or different data. /Robust/ research means finding the same results with the same data but a different code that addresses the same research question. Our lab’s standard for code is to create replicable, reproducible, and robust research. :thumbsup:
+
 |    |    |Data        |Data      |
 |    |    |same        |different |
 |Code|same|reproducible|replicable|
@@ -33,7 +34,7 @@ We also share our work with other researchers and would like our work recognized
 
 What is “version control”, and why should you care? 
 
-A Version Control System (VCS) allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Learn more about version control [[https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control][here.]]
+A Version Control System (VCS) allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Learn more about version control [[https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control][here.]] :open_mouth:
 
 *** Git
 
@@ -44,3 +45,7 @@ Although Git is a VCS, Git thinks about its data very differently compared to ot
 What is GitHub? 
 
 GitHub is a cloud-based, code hosting platform that allows developers to store and manage codes. It lets you and others work together on projects from anywhere. Watch this fun video on the concept of [[https://www.youtube.com/watch?v=w3jLJU7DT5E][Github.]]
+
+Learn more the basics functions of version control, Git, and Github and how they all tie in together [[https://guides.github.com/introduction/git-handbook/][here.]]
+
+Let's download Git and Github
