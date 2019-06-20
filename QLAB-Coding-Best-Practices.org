@@ -237,17 +237,74 @@ Jupyter runs code in many programming languages, but Python is a requirement to 
 
 *** Steps to install Jupyter for Python Scripts
 
-**** /1. [[https://www.anaconda.com/distribution/][Download Anaconda]] - a distribution of Python and other programming languages that include packages such as Jupyter Notebook/
+/1. [[https://www.anaconda.com/distribution/][Download Anaconda]] - a distribution of Python and other programming languages that include packages such as Jupyter Notebook/
 
-**** /2. Follow the [[https://docs.anaconda.com/anaconda/install/][installation instructions]]/ 
+/2. Follow the [[https://docs.anaconda.com/anaconda/install/][installation instructions]]/ 
 
-**** /3. To run the notebook, run the following command in Terminal (Mac/Linux), or Command Prompt (Windows): jupyter notebook/
+/3. To run the notebook, run the following command in Terminal (Mac/Linux), or Command Prompt (Windows): jupyter notebook/
 
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097851897/in/dateposted-public/" title="pasted image 0-9"><img src="https://live.staticflickr.com/65535/48097851897_834c41055c.jpg" width="399" height="102" alt="pasted image 0-9"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
-**** /4. Jupyter will open on a web browser/
+/4. Jupyter will open on a web browser/
 
 *** Steps to install Jupyter for MATLAB Scripts
 
 MATLAB does not come automatically with Jupyter, so there are a couple of extra steps to writing MATLAB scripts on Jupyter. These steps are adapted and summarized from [[https://am111.readthedocs.io/en/latest/jmatlab_install.html][this website]]. These steps work the best *using a Mac/Linux computer*. 
 
+/1. [[https://www.anaconda.com/distribution/][Download Anaconda]] - a distribution of Python and other programming languages that include packages such as Jupyter Notebook/
+
+/2. Execute the following command in Terminal to ensure that python is in the correct directory of Anaconda: *which conda pip python*/
+
+/3. This should confirm the location of python is in the correct directory if the output ends in: “*…/anaconda3/bin*”/
+
+/4. Create a new virtual environment for MATLAB to operate in:/
+
+*conda create -vv -n jmatlab python=3.5 jupyter*
+
+*source activate jmatlab*
+
+/5. Install the MATLAB kernel for Jupyter by typing this in Terminal:/
+
+*pip install matlab_kernal*
+
+*python -m matlab_kernal install*
+
+/6. Check that kernel is installed correctly by entering the following line in Terminal:/
+
+*jupyter kernelspec list*
+
+/7. You should see both Python and MATLAB:/
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097821381/in/dateposted-public/" title="Screen Shot 2019-05-17 at 2.04.59 PM"><img src="https://live.staticflickr.com/65535/48097821381_c2d81650aa.jpg" width="500" height="118" alt="Screen Shot 2019-05-17 at 2.04.59 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+/8. Next, we need to expose MATLAB to Jupyter. Find your MATLAB directory through terminal. In the QLAB computer, enter these lines in terminal:/
+
+*cd “/Applications/MATLAB_R2017a.app/extern/engines/python”*
+
+*python setup.py install*
+
+/9. Now, Jupyter notebook for MATLAB scripts should be properly installed into your computer! These steps only need to be performed once on your computer./
+
+/10. Every time you wish to access Jupyter with MATLAB, enter the following into Terminal:/
+
+*source activate jmatlab*
+
+*jupyter notebook*
+
+*** How to make a new notebook
+
+/1. Typing "jupyter notebook" in Terminal should automatically open Jupyter in a web browser./
+
+/2. To create a new notebook, click on the New drop-down menu. If MATLAB for Jupyter is installed correctly, there should be an option to create a new MATLAB notebook here./
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097897863/in/dateposted-public/" title="pasted image 0-10"><img src="https://live.staticflickr.com/65535/48097897863_cfc1088f22.jpg" width="500" height="195" alt="pasted image 0-10"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+/3. The body of a notebook is composed of cells. A cell can be a "markdown" or "code"./
+
+*Markdown cells:* nicely formatted text cells to support the code 
+
+*Code cells:* these cells contain the lines of code in the script. Jupyter shows the input code as well as the output. 
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097960237/in/dateposted-public/" title="pasted image 0-11"><img src="https://live.staticflickr.com/65535/48097960237_51c14dd45c.jpg" width="500" height="88" alt="pasted image 0-11"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+/4. For more information about creating new notebooks on Jupyter, click [[https://www.datacamp.com/community/tutorials/tutorial-jupyter-notebook][here]]./
