@@ -265,9 +265,9 @@ MATLAB does not come automatically with Jupyter, so there are a couple of extra 
 
 /5. Install the MATLAB kernel for Jupyter by typing this in Terminal:/
 
-*pip install matlab_kernal*
+*pip install matlab_kernel*
 
-*python -m matlab_kernal install*
+*python -m matlab_kernel install*
 
 /6. Check that kernel is installed correctly by entering the following line in Terminal:/
 
