@@ -138,4 +138,14 @@ Every time you initiate a variable, write a comment in the line above to explain
 
 Before your project can be published to the public, it is important to include a ReadMe document. A ReadMe document is a text file that describes the purpose of the project, and steps necessary to use the script.
 
-**** What is a ReadMe document? 
+**** What is a ReadMe document?
+
+A ReadMe is a text file that introduces and explains the project. It usually contains information about how to install and use the script.
+
+This ReadMe file usually displays on the front page of the your the folder you are working in on GitHub.
+
+**** How to create a ReadMe document in an existing repository.
+
+Click on /Create new file/ on your repository.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097625366/in/dateposted-public/" title="pasted image 0"><img src="https://live.staticflickr.com/65535/48097625366_e152599131_b.jpg" width="1024" height="532" alt="pasted image 0"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
