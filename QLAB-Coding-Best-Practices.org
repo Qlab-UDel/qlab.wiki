@@ -114,21 +114,21 @@ For example, another lab member may rerun an analysis with a new dataset, or ada
 
 Every time you initiate a variable, write a comment in the line above to explain the function of the variable.
 
-/Don’t create variable names starting with a number./
+/1. Don’t create variable names starting with a number./
 
-/Variable names must be distinct and descriptive./
+/2. Variable names must be distinct and descriptive./
 
 *Good example:* file_length
 
 *Bad example:* n
 
-/Don’t use capital letters or spaces. Separate words with underscores instead./
+/3. Don’t use capital letters or spaces. Separate words with underscores instead./
 
 *Good example:* participant_age, file_length
 
 *Bad example:* particpantAge, File length, 2_data
 
-/When indexing through a loop, use a clear variable as the index./
+/4. When indexing through a loop, use a clear variable as the index./
 
 *Good example:* row_num, col_num, list_index
 
@@ -156,30 +156,30 @@ Type the file name as /README.md/
 
 *** What to write in a ReadMe file
 
-**** /Project Title/
+**** /1. Project Title/
 
 Beneath the project title, add a brief overview about the project or script. 
 /eg:/
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097660471/in/dateposted-public/" title="pasted image 0-3"><img src="https://live.staticflickr.com/65535/48097660471_3f72f9769e_b.jpg" width="1024" height="150" alt="pasted image 0-3"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
-**** /Table of Contents/
+**** /2. Table of Contents/
 
 Create a table of contents with anchor links to headers used in the rest of the ReadME. See this [[https://gist.github.com/rachelhyman/b1f109155c9dafffe618][link]] for more information about creating anchor links in a ReadMe document. 
 eg: 
 
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097719168/in/dateposted-public/" title="pasted image 0-4"><img src="https://live.staticflickr.com/65535/48097719168_92e0af5139_b.jpg" width="706" height="219" alt="pasted image 0-4"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
-**** /Motivation/
+**** /3. Motivation/
 
 If necessary, add information about the motivation behind the project, and more details about what it aims to do. 
 
-**** /Getting Started/
+**** /4. Getting Started/
 
 Include any details on software that needs to be installed and how to install them if necessary 
 
 Include download links and screenshots to explain process
 
-**** /Explanation of Script/
+**** /5. Explanation of Script/
 
 Include the working directory of the script, and any locations of files needed to run the script
 /eg:/
@@ -190,13 +190,13 @@ If your script has multiple steps, include the general process the script goes t
 
 Add example lines of code to help explain.
 
-**** /Formatting a ReadMe Document/
+**** /6. Formatting a ReadMe Document/
 
 To make a ReadMe easy to read and professional, it is useful to employ formatting such as heading, bullets, and inserting lines of code. 
 
 Information about [[https://help.github.com/en/articles/basic-writing-and-formatting-syntax][basic writing and formatting syntax]] on ReadMe document
 
-**** /Pull Request/
+**** /7. Pull Request/
 
 Once you’ve finalized your script, you are read for a pull request! A pull request lets others see the changes you’ve pushed to a repository. 
 
@@ -214,13 +214,13 @@ Use the *compare* drop-down to select the branch you want to merge into the mast
 
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097706821/in/dateposted-public/" title="pasted image 0-7"><img src="https://live.staticflickr.com/65535/48097706821_21f84a9e05.jpg" width="422" height="90" alt="pasted image 0-7"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
-**** /Add a Description for your Pull Request/
+**** /8. Add a Description for your Pull Request/
 
 Brief description of purpose of script
 
-**** /Be sure to credit authors or papers you may have used to write your script/
+**** /9. Be sure to credit authors or papers you may have used to write your script/
 
-**** /Click on Create Pull Request!/ 
+**** /10. Click on Create Pull Request!/ 
 
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097761598/in/dateposted-public/" title="pasted image 0-8"><img src="https://live.staticflickr.com/65535/48097761598_f94c4cd64d.jpg" width="490" height="89" alt="pasted image 0-8"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
@@ -236,3 +236,18 @@ Jupyter Notebook is a web application that allows you format a script with text,
 Jupyter runs code in many programming languages, but Python is a requirement to install the Jupyter notebook itself. The steps to install Jupyter notebook follow below.
 
 *** Steps to install Jupyter for Python Scripts
+
+**** /1. [[https://www.anaconda.com/distribution/][Download Anaconda]] - a distribution of Python and other programming languages that include packages such as Jupyter Notebook/
+
+**** /2. Follow the [[https://docs.anaconda.com/anaconda/install/][installation instructions]]/ 
+
+**** /3. To run the notebook, run the following command in Terminal (Mac/Linux), or Command Prompt (Windows): jupyter notebook/
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097851897/in/dateposted-public/" title="pasted image 0-9"><img src="https://live.staticflickr.com/65535/48097851897_834c41055c.jpg" width="399" height="102" alt="pasted image 0-9"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+**** /4. Jupyter will open on a web browser/
+
+*** Steps to install Jupyter for MATLAB Scripts
+
+MATLAB does not come automatically with Jupyter, so there are a couple of extra steps to writing MATLAB scripts on Jupyter. These steps are adapted and summarized from [[https://am111.readthedocs.io/en/latest/jmatlab_install.html][this website]]. These steps work the best *using a Mac/Linux computer*. 
+
