@@ -138,14 +138,101 @@ Every time you initiate a variable, write a comment in the line above to explain
 
 Before your project can be published to the public, it is important to include a ReadMe document. A ReadMe document is a text file that describes the purpose of the project, and steps necessary to use the script.
 
-**** What is a ReadMe document?
+*** What is a ReadMe document?
 
 A ReadMe is a text file that introduces and explains the project. It usually contains information about how to install and use the script.
 
 This ReadMe file usually displays on the front page of the your the folder you are working in on GitHub.
 
-**** How to create a ReadMe document in an existing repository.
+*** How to create a ReadMe document in an existing repository.
 
 Click on /Create new file/ on your repository.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097625366/in/dateposted-public/" title="pasted image 0"><img src="https://live.staticflickr.com/65535/48097625366_e152599131_b.jpg" width="1024" height="532" alt="pasted image 0"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097625366/in/dateposted-public/" title="pasted image 0"><img src="https://live.staticflickr.com/65535/48097625366_e152599131_b.jpg" width="1024" height="532" alt="pasted image 0"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+Type the file name as /README.md/
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097625471/in/dateposted-public/" title="pasted image 0-2"><img src="https://live.staticflickr.com/65535/48097625471_9690b24561_b.jpg" width="1024" height="279" alt="pasted image 0-2"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+*** What to write in a ReadMe file
+
+**** /Project Title/
+
+Beneath the project title, add a brief overview about the project or script. 
+/eg:/
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097660471/in/dateposted-public/" title="pasted image 0-3"><img src="https://live.staticflickr.com/65535/48097660471_3f72f9769e_b.jpg" width="1024" height="150" alt="pasted image 0-3"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+**** /Table of Contents/
+
+Create a table of contents with anchor links to headers used in the rest of the ReadME. See this [[https://gist.github.com/rachelhyman/b1f109155c9dafffe618][link]] for more information about creating anchor links in a ReadMe document. 
+eg: 
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097719168/in/dateposted-public/" title="pasted image 0-4"><img src="https://live.staticflickr.com/65535/48097719168_92e0af5139_b.jpg" width="706" height="219" alt="pasted image 0-4"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+**** /Motivation/
+
+If necessary, add information about the motivation behind the project, and more details about what it aims to do. 
+
+**** /Getting Started/
+
+Include any details on software that needs to be installed and how to install them if necessary 
+
+Include download links and screenshots to explain process
+
+**** /Explanation of Script/
+
+Include the working directory of the script, and any locations of files needed to run the script
+/eg:/
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097733313/in/dateposted-public/" title="pasted image 0-5"><img src="https://live.staticflickr.com/65535/48097733313_f5f372f984_b.jpg" width="1024" height="453" alt="pasted image 0-5"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+If your script has multiple steps, include the general process the script goes through. 
+
+Add example lines of code to help explain.
+
+**** /Formatting a ReadMe Document/
+
+To make a ReadMe easy to read and professional, it is useful to employ formatting such as heading, bullets, and inserting lines of code. 
+
+Information about [[https://help.github.com/en/articles/basic-writing-and-formatting-syntax][basic writing and formatting syntax]] on ReadMe document
+
+**** /Pull Request/
+
+Once you’ve finalized your script, you are read for a pull request! A pull request lets others see the changes you’ve pushed to a repository. 
+
+These changes are proposed in your working branch, which ensures the /master/ branch only contains finished and approved work. 
+
+The pull request must be approved by the person in charge of the master branch (Zhenghan) for it to be seen in the QLAB repository by everyone.
+
+To create a pull request, click on Pull Request in the top right corner:
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097800132/in/dateposted-public/" title="pasted image 0-6"><img src="https://live.staticflickr.com/65535/48097800132_69950e22ea_b.jpg" width="1024" height="340" alt="pasted image 0-6"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+Use the *base* drop-down menu to select the branch you’d like to update your changes to. (This will most likely be the master branch). 
+
+Use the *compare* drop-down to select the branch you want to merge into the master branch (in order words, your working branch)
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097706821/in/dateposted-public/" title="pasted image 0-7"><img src="https://live.staticflickr.com/65535/48097706821_21f84a9e05.jpg" width="422" height="90" alt="pasted image 0-7"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+**** /Add a Description for your Pull Request/
+
+Brief description of purpose of script
+
+**** /Be sure to credit authors or papers you may have used to write your script/
+
+**** /Click on Create Pull Request!/ 
+
+[[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097761598/in/dateposted-public/" title="pasted image 0-8"><img src="https://live.staticflickr.com/65535/48097761598_f94c4cd64d.jpg" width="490" height="89" alt="pasted image 0-8"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
+
+Zhenghan will review the script you submitted, and will let you know if any changes need to be made. If everything looks good, it becomes accepted into the QLAB repository. 
+
+
+* Clarity
+
+** Jupyter Notebook
+
+Jupyter Notebook is a web application that allows you format a script with text, headers, visualizations, and equations. It allows the viewer to easily and clearly follow the steps of your script. 
+
+Jupyter runs code in many programming languages, but Python is a requirement to install the Jupyter notebook itself. The steps to install Jupyter notebook follow below.
+
+*** Steps to install Jupyter for Python Scripts
