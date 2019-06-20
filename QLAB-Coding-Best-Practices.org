@@ -134,5 +134,8 @@ Every time you initiate a variable, write a comment in the line above to explain
 
 *Bad example:* i, j, k, x
 
+** ReadMe Document
 
+Before your project can be published to the public, it is important to include a ReadMe document. A ReadMe document is a text file that describes the purpose of the project, and steps necessary to use the script.
 
+**** What is a ReadMe document? 
