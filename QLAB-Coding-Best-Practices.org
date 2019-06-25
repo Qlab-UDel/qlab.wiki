@@ -232,13 +232,15 @@ Zhenghan will review the script you submitted, and will let you know if any chan
 
 NAS is a remote server that the QLAB uses to store all the study data, as well as most of the documents and information for the studies we run. It also contains most of the administrative and logistic information. It is a very important resource that contains vital information pertaining to the projects and lab in general. It is password protected to keep participant and lab data secure. No data or files should be moved, created, or deleted from NAS unless explicitly instructed by a lab supervisor.
 
-1. Make sure files/scripts can also be run on NAS. Only have one version of your script and keep it on NAS.
+1. Make sure files/scripts can also be run on NAS. 
 
-2. Give a stable name to your file
+2. Keep the most updated version of your script on NAS. This should be the same copy as the one on the master QLAB Repository. 
 
-3. Set your script’s working directory so it can run off NAS without needing to download files locally
+2. Give a stable name to your file.
 
-4. Write a line at the beginning of your script that clears your workspace before running any additional code
+3. Set your script’s working directory so it can run off NAS without needing to download files locally.
+
+4. Write a line at the beginning of your script that clears your workspace before running any additional code.
 
 
 
