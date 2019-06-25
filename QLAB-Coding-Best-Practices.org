@@ -14,7 +14,8 @@ Reproducibility and Open Science
     3. Documentation
       * Comments
       * ReadMe Document
-    4. Clarity
+    4. Network Attached Storage (NAS)
+    5. Clarity
       * Jupyter Notebook
 
 * Reproducibility and Open Science
@@ -225,6 +226,20 @@ Brief description of purpose of script
 [[<a data-flickr-embed="true"  href="https://www.flickr.com/photos/182067818@N05/48097761598/in/dateposted-public/" title="pasted image 0-8"><img src="https://live.staticflickr.com/65535/48097761598_f94c4cd64d.jpg" width="490" height="89" alt="pasted image 0-8"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
 Zhenghan will review the script you submitted, and will let you know if any changes need to be made. If everything looks good, it becomes accepted into the QLAB repository. 
+
+
+* Network Attached Storage (NAS)
+
+NAS is a remote server that the QLAB uses to store all the study data, as well as most of the documents and information for the studies we run. It also contains most of the administrative and logistic information. It is a very important resource that contains vital information pertaining to the projects and lab in general. It is password protected to keep participant and lab data secure. No data or files should be moved, created, or deleted from NAS unless explicitly instructed by a lab supervisor.
+
+1. Make sure files/scripts can also be run on NAS. Only have one version of your script and keep it on NAS.
+
+2. Give a stable name to your file
+
+3. Set your script’s working directory so it can run off NAS without needing to download files locally
+
+4. Write a line at the beginning of your script that clears your workspace before running any additional code
+
 
 
 * Clarity
