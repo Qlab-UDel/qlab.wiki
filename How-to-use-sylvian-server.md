@@ -11,6 +11,6 @@
 
 # General rule of thumb for data organization
 * NAS is mounted at /home/nas/.
-* /home/qigroup/ is regularly backed up on NAS. Therefore, try not to save duplicate files in /home/qigroup/.
+* /home/nas/projects/blast/data is regularly backed up on NAS. Therefore, try not to save duplicate files in /home/nas/projects/blast/data.
 * Every user in the qigroup (`groups`) has the read, write, and execution privilege in the folder of /home/qigroup.
 * For files and folders you do not want other people to edit or read, save them in your own home directory: /home/yourusername/
