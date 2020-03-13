@@ -80,3 +80,5 @@ salloc: Waiting for resource configuration
 salloc: Nodes r00g01 are ready for job
 ```
 And you will be logged into that node with the mentioned specifications. If there are no resources available you will see the terminal stucks on the second last line. You need to communicate with the group to free a resource or you may contact HPC. 
+
+Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running. Otherwise, you will loose your job. 
