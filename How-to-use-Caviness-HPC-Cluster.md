@@ -65,7 +65,7 @@ tmux enables you to run a process in the background so when you exist your *sess
 
 Note: exist is different than detach. Exist will kill the session, detach will keep it in the background. 
 
-##Allocate Resources
+## Allocate Resources
 When you logged in to the Caviness, you will see the node you are in like:
 `(cbbi:{username})@login00 `, which means you are in the login node. Login node is only for login and other light management work. You shouldn't run code on this node since isn't dedicated to heavy computations. So you need to allocate a node for your job. UD divides resources to different group so ensure you are logged into `cbbi` group. To allocate a resource: 
 ```salloc --gres=gpu --mem 64G ``` 
