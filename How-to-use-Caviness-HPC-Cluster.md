@@ -50,3 +50,17 @@ SLURM primer: http://www.nccs.nasa.gov/primer/slurm/slurm.html#quickstart
 SLURM summary: http://slurm.schedmd.com/pdfs/summary.pdf
 
 SLURM commands in relation to other batch managers: http://slurm.schedmd.com/rosetta.pdf
+
+
+## Using tmux
+tmux enables you to run a process in the background so when you exist your *session*, it will keep running. tmux *attaches* and *detaches* processes. Attach means create/get back to a session, detach means to leave the session but keeps it running. 
+
+1. Attach a session: 
+`tmux new -s {session_name} -d` in case you want to create a session. `-d` means detach, which means create a session without attaching it. 
+`tmux attach-session -t {session_name}` in case you want to get back to another session.
+2. Detach a session:
+`tmux detach`
+3. See all sessions:
+`tmux ls`
+
+Note: exist is different than detach. Exist will kill the session, detach will keep it in the background. 
