@@ -83,7 +83,7 @@ And you will be logged into that node with the mentioned specifications. If ther
 
 Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running. Otherwise, you will loose your job. 
 
-##Run fmriPrep
+## Run fmriPrep on cluster
 `workgroup -g cbbi`
 
 `cd /work/cbbi/qlab`
