@@ -82,3 +82,12 @@ salloc: Nodes r00g01 are ready for job
 And you will be logged into that node with the mentioned specifications. If there are no resources available you will see the terminal stucks on the second last line. You need to communicate with the group to free a resource or you may contact HPC. 
 
 Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running. Otherwise, you will loose your job. 
+
+##Run fmriPrep
+`workgroup -g cbbi`
+
+`cd /work/cbbi/qlab`
+
+` singularity run --cleanenv ./images/fmriprep-20.0.3.simg {targetBidsFilesPath} {targetDerivativeFilesPath}  participant --fs-license-file ../sw/freesurf/freesurfer/licence.txt `
+
+Note: this freesurfer license is under the name of Hassan Baker. We need a QLAB license.
