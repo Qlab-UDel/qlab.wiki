@@ -83,7 +83,7 @@ And you will be logged into that node with the mentioned specifications. If ther
 
 Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running. Otherwise, you will loose your job. 
 
-## Run fmriPrep on cluster
+## Run fmriPrep on Cluster
 `workgroup -g cbbi`
 
 `salloc --gres=gpu --mem 64G `
@@ -91,3 +91,18 @@ Note: ALWAYS log into a session using `tmux` before you run the code to ensure t
 `singularity run --cleanenv --bind /work/cbbi/sw/freesurf/freesurfer/:/var/license /work/cbbi/qlab/images/fmriprep-20.0.3.simg {targetBidsFilesPath} {targetDerivativeFilesPath}  participant --fs-license-file /var/license/licence.txt`
 
 Note: this freesurfer license is under the name of Hassan Baker. We need a QLAB license. Also, you may change the allocated resources in step 2 to what you need. 
+
+## Managing Python Packages
+
+You can use `anaconda` to install python packages. First, we need to import anaconda: 
+
+` vpkg_require anaconda/5.2.0:python2`
+
+` vpkg_require anaconda/5.2.0:python3`
+
+Note that we have two different versions for Python2.X and Python3.X. Then, you install the package you need using the following command:
+
+` conda install -c anaconda {packageName}`
+
+Tip: it's better to search the package name in Anaconda repo so you can precisely address the package name. Sometimes Python packages have different names and needs more parameters to download. 
+Note: Anaconda contains the majority of Python packages but sometimes you won't find them in the Anaconda repo.
