@@ -102,7 +102,17 @@ OR
 
 ` vpkg_require anaconda/5.2.0:python3`
 
-Note that we have two different versions for Python2.X and Python3.X. Then, you install the package you need using the following command:
+Note that we have two different versions for Python2.X and Python3.X.
+
+Second, we need to create a Virtual Environment for Anaconda. This is necessary since each group needs to import their own packages separately on their own scope. 
+
+`conda create --name cbbi   ` TODO: I assume this should happen once, so I already created this env for all `cbbi` member. However, I noticed that the environment was created on my home directory. @Reader: please ignore this command and proceed to the next one. If it breaks, please let @bakerhassan knows. 
+
+Then, we need to activate this env by the command: 
+
+`source activate cbbi`
+
+Then, you install the package you need using the following command:
 
 ` conda install -c anaconda {packageName}`
 
