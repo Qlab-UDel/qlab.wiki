@@ -98,6 +98,8 @@ You can use `anaconda` to install python packages. First, we need to import anac
 
 ` vpkg_require anaconda/5.2.0:python2`
 
+OR
+
 ` vpkg_require anaconda/5.2.0:python3`
 
 Note that we have two different versions for Python2.X and Python3.X. Then, you install the package you need using the following command:
@@ -105,4 +107,6 @@ Note that we have two different versions for Python2.X and Python3.X. Then, you 
 ` conda install -c anaconda {packageName}`
 
 Tip: it's better to search the package name in Anaconda repo so you can precisely address the package name. Sometimes Python packages have different names and needs more parameters to download. 
+
+
 Note: Anaconda contains the majority of Python packages but sometimes you won't find them in the Anaconda repo.
