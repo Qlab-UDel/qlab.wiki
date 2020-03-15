@@ -121,3 +121,13 @@ Tip: it's better to search the package name in Anaconda repo so you can precisel
 
 
 Note: Anaconda contains the majority of Python packages but sometimes you won't find them in the Anaconda repo.
+
+Note: If you manage your python packages with Anaconda, then that Anaconda's Virtual Env should always be active. A simple way to find if  Anaconda's Virtual Env is active is seeing this in the command line:
+
+`(**cbbi**) [(cbbi:{userName})@login00`
+
+
+Caution: If you want to experiment new packages. For instance, want to use a beta version of Numpy package, don't install packages in the same env. Instead duplicate another env from `cbbi` using this command:
+
+`conda create --name {{testingEnvName}} --clone cbbi`
+
