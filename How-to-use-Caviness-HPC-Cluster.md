@@ -63,7 +63,7 @@ tmux enables you to run a process in the background so when you exist your *sess
 3. See all sessions:
 `tmux ls`
 
-Note: exist is different than detach. Exist will kill the session, detach will keep it in the background. 
+Note: exit is different than detach. Exist will kill the session, detach will keep it in the background. So when you want to leave a session and want to keep it running, don't type `exit`
 
 ## Allocate Resources
 When you logged in to the Caviness, you will see the node you are in like:
