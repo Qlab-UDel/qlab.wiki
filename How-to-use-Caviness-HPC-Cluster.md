@@ -88,6 +88,8 @@ Note: ALWAYS log into a session using `tmux` before you run the code to ensure t
 
 `salloc --gres=gpu --mem 64G `
 
+`vpkg_require singularity `
+
 `singularity run --cleanenv --bind /work/cbbi/sw/freesurf/freesurfer/:/var/license /work/cbbi/qlab/images/fmriprep-20.0.3.simg {targetBidsFilesPath} {targetDerivativeFilesPath}  participant --fs-license-file /var/license/licence.txt`
 
 Note: this freesurfer license is under the name of Hassan Baker. We need a QLAB license. Also, you may change the allocated resources in step 2 to what you need. 
