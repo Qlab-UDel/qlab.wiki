@@ -25,8 +25,10 @@ PATH=/opt/shared/gcc/8.1.0/bin:$PATH
 PATH=/opt/shared/cmake/3.11.3/bin:$PATH
 PATH=/opt/shared/openmpi/3.1.1-intel/bin:$PATH
 PATH=/work/cbbi/sw/fsl/5.0.11/bin:$PATH
+PATH=/work/cbbi/sw/fsl/5.0.11/etc/fslconf:$PATH                                                                       
 
-# Setup a fancy shell command prompt:
+# Setup a fancy shell command prompt: these modifications hide useful information. I would recommend to delete them from the docs. 
+
 prompt1="\[\e[0;33m\][\A]\[\e[0m\]" # Display the time in the bash prompt
 prompt2="\[\e[1;39m\]\u@\h:\W\$\[\e[0m\] " # Add username@host:dir$
 PROMPT_COMMAND='PS1="\[\e[1;37m\e[44m\]${project_name}\[\e[0;0m\]${prompt1}${prompt2}"'
