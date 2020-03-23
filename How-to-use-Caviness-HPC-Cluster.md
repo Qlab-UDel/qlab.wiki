@@ -27,7 +27,9 @@ PATH=/opt/shared/openmpi/3.1.1-intel/bin:$PATH
 PATH=/work/cbbi/sw/fsl/5.0.11/bin:$PATH
 PATH=/work/cbbi/sw/fsl/5.0.11/etc/fslconf:$PATH                                                                       
 
-# Setup a fancy shell command prompt: these modifications hide useful information. I would recommend to delete them from the docs. 
+
+export 
+# Setup a fancy shell command prompt: @TODO these modifications hide useful information. I would recommend to delete them from the docs. 
 
 prompt1="\[\e[0;33m\][\A]\[\e[0m\]" # Display the time in the bash prompt
 prompt2="\[\e[1;39m\]\u@\h:\W\$\[\e[0m\] " # Add username@host:dir$
@@ -43,6 +45,20 @@ alias ls="ls --color=auto"
 * Press ESC, type `:wq` to save the .bashrc.
 * Source the updated .bashrc file
 `source ~/.bashrc`
+
+add the following lines to `~/.bash_profile`:
+
+```
+export PATH
+export FSLDIR=/work/cbbi/sw/fsl/5.0.11                                                                                
+vpkg_require anaconda
+source activate cbbi
+workgroup cbbi
+source  ${FSLDIR}/etc/fslconf/fsl.sh 
+
+```
+Do the same thing of `.bashrc`
+
 
 ## Use the Queuing system
 SLURM (with some PBS compatibility functions) is the queueing system that is being used. SLURM has many capabilities that are extremely helpful in an HPC context. Teaching SLURM is beyond the scope of this intro document. Please familiarize yourself with the numerous tutorials on the web. Here is an example:
