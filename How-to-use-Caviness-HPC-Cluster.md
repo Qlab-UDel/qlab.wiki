@@ -1,8 +1,21 @@
 ## UD [Wiki](http://docs.hpc.udel.edu/abstract/caviness/caviness) page of Caviness
 
+## Set up your ssh config file to enable X forwarding
+* type `vi ~./.ssh/config`
+* press the key i to enter the insert mode
+* copy and paste the following into your .bashrc file (removing pre-existing information)
+```
+Host cavi
+ Hostname caviness.hpc.udel.edu
+ User yourudid
+ ForwardX11 yes
+ ForwardX11Trusted yes
+```
+note: if you are using putty on a PC, check out this [link](http://ocean.stanford.edu/courses/ESS141/PuTTY/). 
+
 ## Log into Caviness
 ```
-ssh yourudid@caviness.hpc.udel.edu
+ssh cavi
 enter your ud password
 workgroup --cd --group cbbi
 ```
@@ -71,6 +84,14 @@ Note: exit is different than detach. Exist will kill the session, detach will ke
 
 You can import software using `vpkg_require` command. For instance, `vpkg_require matlab`,  `vpkg_require anaconda` and so on so forth. 
 
+## Use Matlab interactive GUI desktop
+After you logged into the Caviness, type the following:
+```
+salloc --mem=32GB --time=01:00:00 --x11 -N1 -n1 --partition=_workgroup_
+vpkg_require matlab
+matlab &
+```
+More information about how to use Matlab on Caviness is available [here] (https://docs.hpc.udel.edu/software/matlab/caviness)
 
 ## Allocate Resources
 When you logged in to the Caviness, you will see the node you are in like:
@@ -88,4 +109,4 @@ salloc: Nodes r00g01 are ready for job
 ```
 And you will be logged into that node with the mentioned specifications. If there are no resources available you will see the terminal stucks on the second last line. You need to communicate with the group to free a resource or you may contact HPC. 
 
-Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running. Otherw
+Note: ALWAYS log into a session using `tmux` before you run the code to ensure that if something happen (computer logged off, went to sleep, shutdown, etc.) your process continue running.
