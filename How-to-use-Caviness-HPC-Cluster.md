@@ -91,7 +91,7 @@ salloc --mem=32GB --time=01:00:00 --x11 -N1 -n1 --partition=_workgroup_
 vpkg_require matlab
 matlab &
 ```
-More information about how to use Matlab on Caviness is available [here] (https://docs.hpc.udel.edu/software/matlab/caviness)
+More information about how to use Matlab on Caviness is available [here](https://docs.hpc.udel.edu/software/matlab/caviness).
 
 ## Allocate Resources
 When you logged in to the Caviness, you will see the node you are in like:
