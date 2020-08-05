@@ -4,6 +4,7 @@
 * type `vi ~/.ssh/config`
 * press the key i to enter the insert mode
 * copy and paste the following into your config file (removing pre-existing information)
+* then type :wq! and press enter.
 ```
 Host cavi
  Hostname caviness.hpc.udel.edu
