@@ -1,7 +1,7 @@
 ## UD [Wiki](http://docs.hpc.udel.edu/abstract/caviness/caviness) page of Caviness
 
 ## Set up your ssh config file to enable X forwarding
-* type `vi ~./.ssh/config`
+* type `vi ~/.ssh/config`
 * press the key i to enter the insert mode
 * copy and paste the following into your .bashrc file (removing pre-existing information)
 ```
