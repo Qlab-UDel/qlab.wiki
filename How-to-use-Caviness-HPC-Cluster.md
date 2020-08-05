@@ -3,7 +3,7 @@
 ## Set up your ssh config file to enable X forwarding
 * type `vi ~/.ssh/config`
 * press the key i to enter the insert mode
-* copy and paste the following into your .bashrc file (removing pre-existing information)
+* copy and paste the following into your config file (removing pre-existing information)
 ```
 Host cavi
  Hostname caviness.hpc.udel.edu
