@@ -1,4 +1,5 @@
 ## UD [Wiki](http://docs.hpc.udel.edu/abstract/caviness/caviness) page of Caviness
+## [Why and how to use hpc](https://hpc-carpentry.github.io/hpc-intro/)
 
 ## Set up your ssh config file to enable X forwarding
 * type `vi ~/.ssh/config`
