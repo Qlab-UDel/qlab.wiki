@@ -56,7 +56,7 @@ Here, you will be running a series of commands that will extract gray matter vol
 
 Navigate to your designated output folder and check to see if all 5 text files were created.
 
-```cd /home/qigroup/Documents//<path_to_Freesurfer_reconstructed_files>/<your_folder_name>/```
+```cd /home/qigroup/Documents/<path_to_Freesurfer_reconstructed_files>/<your_folder_name>/```
 
 ```ls```
 
